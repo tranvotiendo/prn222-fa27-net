@@ -91,8 +91,6 @@ Or open the project's solution file in Visual Studio 2022 and press **F5**.
 
 <div align="center">
 
-**If you find this repository helpful, feel free to give it a star!**
-
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:512BD4,100:F37021&height=100&section=footer" width="100%" alt=""/>
 
 </div>
